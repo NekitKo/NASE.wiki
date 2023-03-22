@@ -1,3 +1,3 @@
 # Диаграмма прецедентов использования
 Показывает работу приложения с точки зрения клиента
-![2023-03-14_13-27-57](https://user-images.githubusercontent.com/113829120/224972719-7fbfbc2c-9090-4072-9159-fc740d900470.png)
+![Диаграмма без названия drawio](https://user-images.githubusercontent.com/115219395/226840175-c83f7c0c-ff0f-4574-bea3-41f69ef28ea4.png)
